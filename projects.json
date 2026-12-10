@@ -1,0 +1,105 @@
+[
+  {
+    "name": "THE CREW",
+    "type": "Hackathon \u00b7 Applied AI",
+    "cats": "ai software",
+    "num": "01",
+    "art": "crew",
+    "desc": "Real-time fraud prevention with explainable risk decisions and a fault-tolerant evidence ledger.",
+    "details": "Built a full-stack platform combining Gemini-powered manipulation detection, ElevenLabs voice analysis and a deterministic risk engine. Implemented an idempotent PostgreSQL / TimescaleDB evidence ledger with in-memory fallback; deployed React and FastAPI services with Nginx and HTTPS.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "Gemini",
+      "TimescaleDB"
+    ],
+    "url": "https://github.com/FnuRuchika/the-crew",
+    "link": "View team repository"
+  },
+  {
+    "name": "SafeDrive",
+    "type": "Computer vision \u00b7 Real-time systems",
+    "cats": "ai software",
+    "num": "02",
+    "art": "drive",
+    "desc": "Driver monitoring that identifies drowsiness, yawning and distraction from facial landmarks.",
+    "details": "Developed a Python / OpenCV / Dlib monitoring pipeline and a browser-based React / MediaPipe implementation. Includes eye and mouth aspect ratios, head-pose monitoring, audio alerts and a GPU-to-CPU fallback in the web architecture.",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "MediaPipe",
+      "React"
+    ],
+    "url": "https://github.com/wanipranav/Safe-Drive",
+    "link": "View repository"
+  },
+  {
+    "name": "Secure Medical Data Processing",
+    "type": "Data engineering \u00b7 Privacy-aware ML",
+    "cats": "data ai",
+    "num": "03",
+    "art": "secure",
+    "desc": "A clinical data pipeline with de-identification, masking and encryption before model training.",
+    "details": "Separated raw, processed and encrypted data; used scikit-learn for model evaluation and a Flask demo for threshold exploration. Repository reports approximately 0.86 ROC-AUC. Educational prototype, not a certified HIPAA-compliant product or clinical tool.",
+    "tags": [
+      "Pandas",
+      "Cryptography",
+      "scikit-learn",
+      "Flask"
+    ],
+    "url": "https://github.com/wanipranav/Secure-Medical-Data-Processing",
+    "link": "View repository"
+  },
+  {
+    "name": "Voice2Code",
+    "type": "Hackathon \u00b7 Accessibility",
+    "cats": "software ai",
+    "num": "04",
+    "art": "voice",
+    "desc": "Hands-free Python coding through spoken commands, with output validation and a browser interface.",
+    "details": "Connected browser speech recognition to Python code generation and a Flask execution service. R\u00e9sum\u00e9 describes AST and JSON-schema validation across 50+ spoken inputs. The repository documents a local learning demo with basic execution restrictions.",
+    "tags": [
+      "Python",
+      "Flask",
+      "Web Speech API",
+      "AST"
+    ],
+    "url": "https://github.com/wanipranav/Voice2Code",
+    "link": "View repository"
+  },
+  {
+    "name": "Heart Failure Prediction",
+    "type": "Machine learning \u00b7 Full-stack",
+    "cats": "ai software",
+    "num": "05",
+    "art": "heart",
+    "desc": "An interactive risk prediction application with calibrated classification models.",
+    "details": "Built a React interface and FastAPI backend around calibrated KNN and logistic regression models with PCA. Displays model probability and input explanations. For educational purposes only; not a diagnostic tool.",
+    "tags": [
+      "React",
+      "FastAPI",
+      "scikit-learn",
+      "PCA"
+    ],
+    "url": "https://github.com/wanipranav/Heart-Failure-Prediction",
+    "link": "View repository"
+  },
+  {
+    "name": "Resume Analyzer",
+    "type": "Document processing \u00b7 Backend",
+    "cats": "data software",
+    "num": "06",
+    "art": "resume",
+    "desc": "ATS-style keyword matching, skill gaps and feedback from resumes and job descriptions.",
+    "details": "Implemented PDF, DOCX and TXT extraction, normalization, keyword overlap scoring, file validation and modular Flask utilities. Semantic embeddings are a proposed enhancement, not a current feature.",
+    "tags": [
+      "Python",
+      "Flask",
+      "NLP",
+      "Text processing"
+    ],
+    "url": "https://github.com/wanipranav/Resume-Analyzer-Job-Match",
+    "link": "View repository"
+  }
+]
